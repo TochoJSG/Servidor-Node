@@ -1,0 +1,9 @@
+/models
+  ├── index.js
+  ├── Cliente.js
+  ├── Producto.js
+  ├── Venta.js
+  ├── DetalleVenta.js
+  ├── Carrito.js
+  ├── CarritoItem.js
+  └── ...
